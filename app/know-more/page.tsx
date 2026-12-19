@@ -225,90 +225,174 @@ export default function KnowMorePage() {
 
         {/* Timeline Content */}
         <main className="know-more-container">
-          <h1 className="about-main-title">
-            INFORMATYKA <span className="title-gold">6.0</span>
-          </h1>
+          <div className="know-more-hero">
+            <h1 className="about-main-title know-more-title">
+              INFORMATYKA <span className="title-gold">6.0</span>
+            </h1>
+            <p className="know-more-motto">INSPIRE. CREATE. EMPOWER.</p>
+            <p className="know-more-lead">
+              A statewide movement for technology, innovation and inclusion.
+            </p>
+          </div>
 
           {/* Section 1: Introduction */}
           <div className="info-intro-card">
             <h2 className="info-section-title">What is Informatyka?</h2>
-            <p className="info-intro-text">
-              Informatyka is the much-anticipated annual flagship event by the <strong>IEEE Computer Society Kerala Chapter Women in Computing (WiC)</strong>. It brings together passionate minds from Student Branch Chapters (SBCs) across the Travancore, Kochi, and Malabar hubs to celebrate technology, innovation, and inclusion. 
-              <br /><br />
-              It is more than just an event series—it is a space where bold ideas spark, voices are heard, digital literacy is brought to the grassroots, and women in tech are empowered to lead.
+            <div className="info-intro-body">
+              <p className="info-intro-text">
+                Informatyka is the annual flagship initiative of the <strong>IEEE Computer Society Kerala Chapter – Women in Computing (WiC)</strong>, bringing together Student Branch Chapters (SBCs) from across Kerala through a collaborative journey of technology, innovation, leadership and community engagement.
+              </p>
+              <p className="info-intro-text">
+                Connecting 52 Student Branch Chapters across the Travancore, Kochi and Malabar hubs, Informatyka creates a platform for students to explore emerging technologies, develop practical skills, exchange ideas and build meaningful connections.
+              </p>
+              <p className="info-intro-text">
+                More than an event series, Informatyka is a growing ecosystem of opportunities. It takes technology beyond classrooms, brings digital literacy closer to communities, encourages student-led innovation and empowers women to actively shape the future of technology.
+              </p>
+              <p className="info-intro-text">
+                Through five months of structured activities, technical sessions, competitions, workshops, outreach initiatives and regional engagements, Informatyka transforms individual chapter efforts into a unified statewide movement.
+              </p>
+              <p className="info-tagline-highlight">
+                One initiative. Three regional hubs. 52 chapters. One shared vision.
+              </p>
+            </div>
+          </div>
+
+          {/* Section 2: The Informatyka 6.0 Journey */}
+          <div className="timeline-header-group">
+            <h2 className="timeline-title-main timeline-title-compact">The Informatyka 6.0 Journey</h2>
+            <p className="timeline-subtitle">
+              A five-month journey designed to move students from inspiration to innovation and from campus engagement to community impact.
             </p>
           </div>
 
-          {/* Section 2: Operational Timeline */}
-          <h2 className="timeline-title-main">Event Timeline</h2>
           <div className="timeline-wrapper">
 
             {/* Phase 1 */}
             <div className="timeline-phase-card">
               <div className="phase-header">
-                <span className="phase-number">Phase 1</span>
-                <h3 className="phase-title">Event Launch & Onboarding</h3>
-                <span className="phase-date">June 2026</span>
+                <span className="phase-number">Phase 01</span>
+                <h3 className="phase-title">Event Launch &amp; Onboarding</h3>
+                <span className="phase-date">June 2026 | Building the Foundation</span>
               </div>
+              <p className="phase-description">
+                The beginning of a statewide movement. The opening phase focused on introducing Informatyka 6.0, aligning participating chapters and establishing a common vision for the months ahead.
+              </p>
               <ul className="phase-milestones">
-                <li><strong>June 23:</strong> Official Section-wide Kickoff of Informatyka 6.0.</li>
-                <li><strong>June 30:</strong> Mandatory execution of exactly one introductory, orientation, or brand-onboarding event by every participating Student Branch Chapter.</li>
+                <li><strong>June 23:</strong> Official section-wide launch and kickoff of Informatyka 6.0.</li>
+                <li><strong>June 30:</strong> Mandatory execution of one introductory, orientation or brand-onboarding event by every participating Student Branch Chapter.</li>
               </ul>
+              <p className="phase-focus">
+                <strong>Focus:</strong> Awareness, onboarding and chapter mobilisation.
+              </p>
             </div>
 
             {/* Phase 2 */}
             <div className="timeline-phase-card">
               <div className="phase-header">
-                <span className="phase-number">Phase 2</span>
+                <span className="phase-number">Phase 02</span>
                 <h3 className="phase-title">Virtual Technical Tracks</h3>
-                <span className="phase-date">July 2026</span>
+                <span className="phase-date">July 2026 | Expanding Technical Horizons</span>
               </div>
+              <p className="phase-description">
+                The second phase brought the participating chapters together through central coordination and technical knowledge-sharing, encouraging students to explore emerging and in-demand technology domains.
+              </p>
               <ul className="phase-milestones">
-                <li><strong>July 5:</strong> Onboarding briefing call with all 52 Student Branch Chairs and Women in Computing (WiC) leads regarding Leaderboard metrics and central drive operations.</li>
-                <li><strong>July 31:</strong> Compliance deadline for all SBCs to host at least one mandatory Online Technical Event focusing on in-demand domains</li>
+                <li><strong>July 5:</strong> Statewide onboarding and briefing session with all 52 Student Branch Chairs and Women in Computing Leads, introducing leaderboard metrics, reporting guidelines and central drive operations.</li>
+                <li><strong>July 31:</strong> Compliance deadline for every participating SBC to conduct at least one mandatory online technical event focusing on relevant and in-demand technology domains.</li>
               </ul>
+              <p className="phase-focus">
+                <strong>Focus:</strong> Technical exposure, knowledge-sharing and statewide collaboration.
+              </p>
             </div>
 
             {/* Phase 3 */}
             <div className="timeline-phase-card">
               <div className="phase-header">
-                <span className="phase-number">Phase 3</span>
-                <h3 className="phase-title">Technical Sprints & IEEEXtreme Launch</h3>
-                <span className="phase-date">August 2026</span>
+                <span className="phase-number">Phase 03</span>
+                <h3 className="phase-title">Technical Sprints &amp; IEEEXtreme Launch</h3>
+                <span className="phase-date">August 2026 | Learn. Practise. Compete.</span>
               </div>
+              <p className="phase-description">
+                August marked the transition towards intensive technical development, problem-solving and competitive programming. Students were encouraged to strengthen their foundations and prepare for advanced technical challenges.
+              </p>
               <ul className="phase-milestones">
-                <li><strong>August 1:</strong> Launch of intensive IEEEXtreme competitive programming training track and mentorship workshops.</li>
-                <li><strong>August 31:</strong> Compliance deadline for peak technical metrics.(Each individual SBC must successfully execute a minimum of two technical events)</li>
+                <li><strong>August 1:</strong> Launch of the intensive IEEEXtreme competitive programming training track, supported by mentorship sessions and technical workshops.</li>
+                <li><strong>August 31:</strong> Compliance deadline for every participating SBC to successfully conduct a minimum of two technical events.</li>
               </ul>
+              <p className="phase-focus">
+                <strong>Focus:</strong> DSA, coding, competitive programming, technical upskilling and placement readiness.
+              </p>
             </div>
 
             {/* Phase 4 */}
             <div className="timeline-phase-card">
               <div className="phase-header">
-                <span className="phase-number">Phase 4</span>
-                <h3 className="phase-title">Launch of Techsavvy & Buildathon</h3>
-                <span className="phase-date">September 2026</span>
+                <span className="phase-number">Phase 04</span>
+                <h3 className="phase-title">Launch of TechSavvy &amp; Buildathon</h3>
+                <span className="phase-date">September 2026 | Technology with Purpose</span>
               </div>
+              <p className="phase-description">
+                Moving beyond conventional technical learning, September introduced initiatives that connected innovation with real-world challenges and community needs.
+              </p>
               <ul className="phase-milestones">
-                <li><strong>September 1:</strong> Rollout of the state-wide TechSavvy Rural Digital Literacy campaign.</li>
-                <li><strong>September 15:</strong> Release of central hackathon problem statements and Phase 1 registrations for the state-wide Buildathon.</li>
-                <li><strong>September 30:</strong> Compliance deadline requiring every SBC to execute at least one mandatory event.</li>
+                <li><strong>September 1:</strong> Statewide rollout of TechSavvy, the rural digital literacy and technology-awareness campaign.</li>
+                <li><strong>September 15:</strong> Release of the central Buildathon problem statements and opening of Phase 1 registrations for the statewide Buildathon.</li>
+                <li><strong>September 30:</strong> Compliance deadline for every participating SBC to conduct at least one mandatory event.</li>
               </ul>
+              <p className="phase-focus">
+                <strong>Focus:</strong> Digital inclusion, social impact, ideation and collaborative problem-solving.
+              </p>
             </div>
 
             {/* Phase 5 */}
             <div className="timeline-phase-card">
               <div className="phase-header">
-                <span className="phase-number">Phase 5</span>
-                <h3 className="phase-title">Regional Hub Meets & Finale</h3>
-                <span className="phase-date">October 2026</span>
+                <span className="phase-number">Phase 05</span>
+                <h3 className="phase-title">Regional Hub Meets &amp; Grand Finale</h3>
+                <span className="phase-date">October 2026 | Celebrating the Collective Impact</span>
               </div>
+              <p className="phase-description">
+                The concluding phase brought the statewide community together through regional flagship gatherings, project showcases, networking and recognition of outstanding chapter contributions.
+              </p>
               <ul className="phase-milestones">
-                <li><strong>October 1–20:</strong> In-person regional flagship meets (Travancore Hub, Kochi Hub, and Malabar Hub Meets) featuring panels and and Phase 2 Buildathon final project pitches.</li>
-                <li><strong>October 31:</strong> Grand Finale online closing track and crowning the official Informatyka 6.0 Champions!</li>
+                <li><strong>October 1–20:</strong> In-person regional flagship meets across the Travancore, Kochi and Malabar hubs, featuring expert panels, networking opportunities and Phase 2 Buildathon final project pitches.</li>
+                <li><strong>October 31:</strong> Grand Finale and online closing track, celebrating the journey and crowning the official Informatyka 6.0 Champions.</li>
               </ul>
+              <p className="phase-focus">
+                <strong>Focus:</strong> Collaboration, innovation showcases, recognition and celebration.
+              </p>
             </div>
 
+          </div>
+
+          {/* Section 3: Beyond the Five Months */}
+          <div className="info-intro-card beyond-card">
+            <h2 className="info-section-title">Beyond the Five Months</h2>
+            <div className="info-intro-body">
+              <p className="info-intro-text">
+                Informatyka 6.0 was built on a simple belief: technology creates its greatest impact when opportunities are accessible to everyone.
+              </p>
+              <p className="info-intro-text">
+                From technical learning and competitive programming to rural digital literacy and student-led innovation, every phase contributed to a larger vision of building a connected, capable and empowered technology community.
+              </p>
+              <div className="beyond-metrics">
+                <span>11,500+ People Reached</span>
+                <span className="beyond-divider" aria-hidden="true">|</span>
+                <span>240+ Events</span>
+                <span className="beyond-divider" aria-hidden="true">|</span>
+                <span>50+ Colleges</span>
+                <span className="beyond-divider" aria-hidden="true">|</span>
+                <span>52 Student Branch Chapters</span>
+                <span className="beyond-divider" aria-hidden="true">|</span>
+                <span>3 Regional Hubs</span>
+              </div>
+              <p className="info-intro-text">
+                We set out to create opportunities. Together, we built a movement.
+              </p>
+              <p className="beyond-closing-tagline">
+                INFORMATYKA 6.0 — MORE THAN AN EVENT. A MOVEMENT.
+              </p>
+            </div>
           </div>
         </main>
 

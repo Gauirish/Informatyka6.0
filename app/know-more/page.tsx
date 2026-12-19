@@ -216,6 +216,7 @@ export default function KnowMorePage() {
           <ul className="nav-links">
             <li><Link href="/" className="nav-link">Home</Link></li>
             <li><Link href="/about" className="nav-link">About</Link></li>
+            <li><Link href="/gallery" className="nav-link">Gallery</Link></li>
             <li><Link href="/contact" className="nav-link">Contact</Link></li>
           </ul>
           <button className="menu-toggle-btn" aria-label="Toggle Menu" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -413,6 +414,9 @@ export default function KnowMorePage() {
             </li>
             <li>
               <Link href="/about" className="overlay-link" onClick={() => setIsMenuOpen(false)}>About</Link>
+            </li>
+            <li>
+              <Link href="/gallery" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Gallery</Link>
             </li>
             <li>
               <Link href="/contact" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Contact</Link>

@@ -219,7 +219,6 @@ export default function AboutPage() {
           <ul className="nav-links">
             <li><Link href="/" className="nav-link">Home</Link></li>
             <li><Link href="/about" className="nav-link active">About</Link></li>
-            <li><Link href="/events" className="nav-link">Events</Link></li>
             <li><Link href="/contact" className="nav-link">Contact</Link></li>
           </ul>
           <button className="menu-toggle-btn" aria-label="Toggle Menu" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -298,9 +297,6 @@ export default function AboutPage() {
             </li>
             <li>
               <Link href="/about" className="overlay-link" onClick={() => setIsMenuOpen(false)}>About</Link>
-            </li>
-            <li>
-              <Link href="/events" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Events</Link>
             </li>
             <li>
               <Link href="/contact" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Contact</Link>

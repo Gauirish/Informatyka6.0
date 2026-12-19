@@ -458,7 +458,6 @@ export default function Home() {
           <ul className="nav-links">
             <li><Link href="/" className="nav-link">Home</Link></li>
             <li><Link href="/about" className="nav-link">About</Link></li>
-            <li><Link href="/events" className="nav-link">Events</Link></li>
             <li><Link href="/contact" className="nav-link">Contact</Link></li>
           </ul>
           {/* Mobile Menu Button (Hamburger / Morph to Cross) */}
@@ -568,7 +567,7 @@ export default function Home() {
         </section>
 
         {/* Leaderboard Section */}
-        <section className="leaderboard-section" id="events">
+        <section className="leaderboard-section" id="leaderboard">
 
           <div className="leaderboard-container">
             <h2 className="leaderboard-title">Current Leaderboard</h2>
@@ -663,9 +662,6 @@ export default function Home() {
             </li>
             <li>
               <Link href="/about" className="overlay-link" onClick={() => setIsMenuOpen(false)}>About</Link>
-            </li>
-            <li>
-              <Link href="/events" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Events</Link>
             </li>
             <li>
               <Link href="/contact" className="overlay-link" onClick={() => setIsMenuOpen(false)}>Contact</Link>
